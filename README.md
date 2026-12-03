@@ -42,3 +42,10 @@ Scores below are for the high-risk class. Base rate: 10% of sites are high risk.
 | Depth 5 + pruning (alpha 0.0005), high if P(high) >= 0.15 | 17 | about 17% | 33.3% | 19.7% | 0.25 | 0.29 |
 
 Profile-only features limit how well any model can separate high-risk sites; a flag is a screening signal, not a verdict.
+
+### Phase 3 final model (credible TRIR target, validation set)
+| Model | Leaves | Sites flagged high | High recall | High precision | F1 | F2 |
+|---|---|---|---|---|---|---|
+| Depth 5 + pruning (alpha 0.0005), credible TRIR (K = 200,000), high if P(high) >= 0.15 | 13 | 10.1% | 42.1% | 41.5% | 0.42 | 0.42 |
+
+Not directly comparable to the earlier rows: the target changed from raw TRIR to credible TRIR.
